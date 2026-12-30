@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Михаил Загумённов — Экспоненциальный коучинг</title>
+<meta name="description" content="Экспоненциальный коуч для предпринимателей и ТОП-менеджеров. Любые перемены начинаются внутри.">
+<script>
+(function(){
+  if(!matchMedia('(max-width: 700px)').matches) return;
+  if('scrollRestoration' in history) history.scrollRestoration='manual';
+  var nav=performance.getEntriesByType&&performance.getEntriesByType('navigation')[0];
+  var reload=nav?nav.type==='reload':performance.navigation&&performance.navigation.type===1;
+  if(!reload) return;
+  if(location.hash) history.replaceState(history.state,'',location.pathname+location.search);
+  document.documentElement.classList.add('mobile-reload');
+  var top=function(){window.scrollTo({top:0,left:0,behavior:'instant'});};
+  top();
+  addEventListener('pageshow',function(){top();requestAnimationFrame(function(){top();document.documentElement.classList.remove('mobile-reload');});},{once:true});
+})();
+</script>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="flow.css">
+<script src="app.js" defer></script>
+<script src="continuation.js" defer></script>
+<script src="reveals.js" defer></script>
+<script src="flow.js" defer></script>
+<script src="story-hero.js" defer></script>
+</head>
+<body>
+<main>
+<header class="header wrap flow-header">
+    <a href="#home" class="brand" aria-label="Михаил Загумённов — главная"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Михаил Загумённов</span></a>
+    <nav class="flow-nav" aria-label="Навигация"><a href="#about">Обо мне</a><a href="#approach">Подход</a><a href="#values">Ценности</a></nav>
+    <div class="header-actions"><button class="motion" id="motion" type="button" aria-pressed="true"><span class="equalizer" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span id="motion-label">Анимация вкл.</span></button><button type="button" class="header-book" data-session>Сессия без оплаты <svg class="ui-arrow" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 15 15 5 M6 5h9v9"/></svg></button></div>
+</header>
+<section class="hero" id="home" aria-labelledby="main-title">
+  <div class="hero-scene">
+    <div class="hero-landscape"></div><div class="hero-shade"></div>
+    <div class="state-haze" aria-hidden="true"></div>
+    <div class="story-hero-art" aria-hidden="true">
+      <div class="story-glow"></div>
+      <canvas id="story-aura"></canvas>
+      <canvas id="story-reflection"></canvas>
+    </div>
+    <svg class="state-contours" aria-hidden="true" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" fill="none">
+      <path d="M-180 60 C 230 75 440 298 326 655 C 225 949 -4 915 -110 755 M 1580 15 C 1070 -100 904 125 957 375 C 1014 644 1491 710 1581 543 M 502 1014 C 595 617 1051 498 1500 793" vector-effect="non-scaling-stroke"/>
+    </svg>
+    <div class="hero-content wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="rule"></span>Внутренняя опора в эпоху перемен</p>
+        <h1 id="main-title">Любые перемены<br><em>начинаются внутри</em></h1>
+      </div>
+      <div class="hero-art-space" aria-hidden="true"></div>
+      <div class="hero-aside">
+        <p class="lead">Экспоненциальный коучинг для предпринимателей и ТОП-менеджеров, которые хотят вернуть ясность, энергию и внутреннюю опору</p>
+        <div class="hero-choices">
+          <button class="primary" data-session>Записаться на стратегическую сессию</button>
+          <a class="scroll-link" href="#inner-state">Исследовать своё состояние <svg class="ui-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2v19m-7-7 7 7 7-7"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="state-scene" id="inner-state" aria-label="Внутренняя опора">
+      <div class="state-message state-before">
+        <h2>Часто мы пытаемся «чинить»<br> внешние обстоятельства.</h2>
+        <p>А что, если начать с себя?</p>
+      </div>
+      <div class="state-message state-after">
+        <h2>Настоящие изменения происходят,<br> <em>когда меняется наше внутреннее состояние.</em></h2>
+        <p>И у каждого человека есть достаточно ресурсов для перемен.</p>
+      </div>
+      <button class="state-switch" id="state-switch" type="button" role="switch" aria-checked="false" aria-label="Переключить состояние"><span>Внутренняя опора</span><span class="switch-track"><span class="switch-thumb"></span></span></button>
+      <a class="state-next" href="#about">Познакомиться <svg class="ui-arrow" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 3v14 M5 12l5 5 5-5"/></svg></a>
+    </div>
+  </div>
+</section>
+<section class="about" id="about" aria-labelledby="about-title">
+  <div class="portrait" role="img" aria-label="Михаил Загумённов"></div>
+  <div class="about-fade"></div>
+  <div class="wrap about-layout">
+    <div class="about-copy">
+      <p class="eyebrow dark"><span class="rule"></span>Ваш проводник</p>
+      <h2 id="about-title">Привет!<br><em>Рад знакомству.</em></h2>
+      <p class="about-lead">Меня зовут Михаил Альбертович, я здесь, чтобы быть вашим проводником к ясности, энергии и полезным привычкам — в бизнесе и жизни.</p>
+      <span class="short-rule"></span>
+      <p class="about-quote">Мое глубокое убеждение, что любые перемены начинаются внутри. И у каждого человека есть достаточно ресурсов для них.</p>
+    </div>
+  </div>
+</section>
+<section class="audience" id="audience" aria-labelledby="audience-title">
+  <div class="audience-aura" aria-hidden="true"></div>
+  <div class="wrap audience-layout">
+    <div class="audience-intro">
+      <h2 id="audience-title"><span>Кто может прийти</span><br><span>в работу <em>со мной</em></span></h2>
+      <p class="audience-note">Часто мы пытаемся «чинить» внешние обстоятельства, но настоящие изменения происходят, когда меняется наше внутреннее состояние.</p>
+      <div class="audience-bottom"><button class="outline" data-session>Записаться на стратегическую сессию</button></div>
+    </div>
+    <div class="audience-list">
+      <article><span class="dot" aria-hidden="true"></span><p>Те, кто чувствует усталость и будто бы топчется на месте.</p></article>
+      <article><span class="dot" aria-hidden="true"></span><p>Те, у кого пропал драйв и всё чаще возникает вопрос: «А зачем я вообще этим занимаюсь?»</p></article>
+      <article><span class="dot" aria-hidden="true"></span><p>Лидеры, которые выгорели или потеряли интерес к своему делу.</p></article>
+      <article><span class="dot" aria-hidden="true"></span><p>Те, у кого сбоит команда, процессы или отношения — и нет радости ни в бизнесе, ни в жизни.</p></article>
+    </div>
+  </div>
+</section>
+<section class="philosophy continuation" id="philosophy" aria-labelledby="philosophy-title">
+  <div class="philosophy-image" aria-hidden="true"></div>
+  <div class="wrap philosophy-inner">
+    <p class="eyebrow"><span class="rule"></span>Моя философия</p>
+    <h2 id="philosophy-title">Из состояния<br><em>рождаются решения.</em></h2>
+    <p>Во время работы строим ответственный и партнерский диалог на равных.</p>
+    <p>Я знаю, как важно иметь рядом того, с кем можно открыто и честно поговорить — без масок, пафоса и статусов.</p>
+    <p class="philosophy-close">Здесь нет «правильных» или «неправильных» чувств и мыслей — есть только вы, ваш опыт и искренний интерес к себе.</p>
+  </div>
+</section>
+<section class="approach continuation" id="approach" aria-labelledby="approach-title">
+  <div class="wrap">
+    <div class="section-head">
+      <div><p class="eyebrow"><span class="rule"></span>Мой подход</p><h2 id="approach-title">Метакогнитивное<br><em>программирование</em></h2></div>
+      <p>Я работаю через метакогнитивное программирование — очень человечный подход, который помогает:</p>
+    </div>
+    <div class="approach-flow">
+      <article class="flow-stage">
+        <div class="stage-art stage-release" aria-hidden="true"><svg class="stage-vector release-vector" viewBox="0 0 360 230" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="release-gradient" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7bc9bc" stop-opacity=".38"/><stop offset=".48" stop-color="#c5eadd" stop-opacity=".85"/><stop offset="1" stop-color="#efd4a2"/></linearGradient>
+    <radialGradient id="release-halo"><stop offset="0" stop-color="#76d5c3" stop-opacity=".18"/><stop offset="1" stop-color="#76d5c3" stop-opacity="0"/></radialGradient>
+  </defs>
+  <ellipse cx="176" cy="115" rx="125" ry="89" fill="url(#release-halo)"/>
+  <g fill="none" stroke="url(#release-gradient)" stroke-linecap="round" stroke-linejoin="round">
+    <path data-release-strand="0" stroke-width="0.9" opacity="0.74" d="M34.00 94.18 L37.65 93.93 L41.30 93.70 L44.95 93.47 L48.60 93.25 L52.25 93.05 L55.90 92.84 L59.53 92.65 L63.14 92.45 L66.72 92.23 L70.26 91.98 L73.77 91.68 L77.24 91.32 L80.70 90.88 L84.17 90.38 L87.68 89.82 L91.28 89.23 L95.01 88.67 L98.91 88.18 L103.02 87.85 L107.35 87.72 L111.89 87.87 L116.62 88.34 L121.47 89.16 L126.36 90.30 L131.19 91.72 L135.83 93.35 L140.16 95.05 L144.08 96.70 L147.50 98.13 L150.38 99.19 L152.69 99.74 L154.49 99.67 L155.87 98.91 L156.94 97.44 L157.88 95.33 L158.87 92.65 L160.11 89.57 L161.77 86.27 L164.00 82.97 L166.91 79.88 L170.55 77.21 L174.92 75.12 L179.95 73.73 L185.55 73.11 L191.55 73.27 L197.78 74.14 L204.05 75.61 L210.18 77.54 L216.01 79.74 L221.43 82.03 L226.35 84.24 L230.74 86.20 L234.61 87.80 L238.01 88.96 L241.04 89.65 L243.78 89.89 L246.37 89.71 L248.90 89.19 L251.48 88.43 L254.18 87.53 L257.04 86.57 L260.11 85.63 L263.36 84.78 L266.80 84.06 L270.39 83.48 L274.08 83.03 L277.85 82.72 L281.65 82.50 L285.45 82.35 L289.23 82.25 L292.99 82.16 L296.71 82.08 L300.41 81.99 L304.09 81.89 L307.75 81.78 L311.40 81.67 L315.05 81.55 L318.70 81.44 L322.35 81.33 L326.00 81.22"/>
+    <path data-release-strand="1" stroke-width="0.9" opacity="0.62" d="M34.00 99.31 L37.65 99.22 L41.30 99.12 L44.95 99.04 L48.60 98.95 L52.24 98.88 L55.88 98.80 L59.50 98.71 L63.10 98.61 L66.67 98.48 L70.22 98.32 L73.75 98.11 L77.27 97.86 L80.80 97.58 L84.39 97.28 L88.05 97.00 L91.84 96.79 L95.78 96.68 L99.90 96.72 L104.20 96.97 L108.67 97.45 L113.28 98.18 L117.96 99.14 L122.63 100.29 L127.20 101.57 L131.54 102.88 L135.56 104.10 L139.16 105.10 L142.28 105.77 L144.89 105.98 L146.99 105.65 L148.66 104.74 L149.98 103.25 L151.11 101.21 L152.20 98.74 L153.45 95.98 L155.03 93.08 L157.11 90.26 L159.81 87.69 L163.22 85.57 L167.37 84.03 L172.23 83.17 L177.70 83.05 L183.66 83.65 L189.94 84.90 L196.35 86.69 L202.70 88.85 L208.81 91.23 L214.53 93.62 L219.74 95.86 L224.40 97.80 L228.48 99.32 L232.01 100.36 L235.08 100.88 L237.79 100.92 L240.25 100.51 L242.59 99.76 L244.93 98.76 L247.37 97.61 L249.98 96.43 L252.80 95.29 L255.86 94.27 L259.16 93.40 L262.65 92.71 L266.31 92.20 L270.09 91.84 L273.93 91.60 L277.80 91.45 L281.66 91.36 L285.49 91.29 L289.29 91.22 L293.04 91.13 L296.75 91.02 L300.44 90.89 L304.10 90.74 L307.76 90.58 L311.40 90.41 L315.05 90.23 L318.70 90.06 L322.35 89.90 L326.00 89.74"/>
+    <path data-release-strand="2" stroke-width="0.9" opacity="0.74" d="M34.00 104.51 L37.65 104.55 L41.30 104.60 L44.95 104.64 L48.60 104.69 L52.24 104.74 L55.87 104.78 L59.48 104.80 L63.08 104.81 L66.66 104.80 L70.23 104.76 L73.80 104.70 L77.38 104.63 L81.02 104.57 L84.73 104.56 L88.55 104.62 L92.50 104.78 L96.60 105.09 L100.84 105.55 L105.22 106.19 L109.70 106.98 L114.20 107.90 L118.65 108.89 L122.96 109.87 L127.03 110.76 L130.77 111.45 L134.10 111.84 L136.98 111.85 L139.40 111.41 L141.37 110.49 L142.99 109.10 L144.35 107.28 L145.61 105.14 L146.94 102.80 L148.51 100.40 L150.49 98.13 L153.03 96.14 L156.23 94.59 L160.15 93.60 L164.78 93.25 L170.08 93.57 L175.94 94.54 L182.19 96.09 L188.67 98.09 L195.17 100.38 L201.50 102.81 L207.49 105.19 L212.99 107.36 L217.93 109.17 L222.24 110.52 L225.96 111.36 L229.12 111.66 L231.83 111.45 L234.20 110.80 L236.38 109.81 L238.49 108.57 L240.65 107.21 L242.98 105.83 L245.53 104.53 L248.36 103.38 L251.46 102.42 L254.83 101.66 L258.41 101.12 L262.17 100.76 L266.05 100.55 L269.99 100.44 L273.95 100.39 L277.88 100.37 L281.77 100.35 L285.61 100.29 L289.39 100.20 L293.11 100.07 L296.80 99.91 L300.47 99.72 L304.12 99.51 L307.76 99.29 L311.41 99.06 L315.05 98.84 L318.70 98.62 L322.35 98.40 L326.00 98.19"/>
+    <path data-release-strand="3" stroke-width="0.9" opacity="0.62" d="M34.00 109.74 L37.65 109.92 L41.30 110.10 L44.95 110.27 L48.59 110.44 L52.23 110.61 L55.86 110.77 L59.48 110.92 L63.08 111.05 L66.68 111.17 L70.29 111.29 L73.91 111.41 L77.58 111.56 L81.31 111.75 L85.14 112.00 L89.08 112.35 L93.14 112.80 L97.31 113.37 L101.59 114.03 L105.92 114.77 L110.24 115.54 L114.49 116.29 L118.57 116.95 L122.40 117.43 L125.90 117.67 L129.02 117.59 L131.73 117.16 L134.02 116.35 L135.95 115.17 L137.59 113.68 L139.07 111.95 L140.55 110.09 L142.17 108.23 L144.11 106.53 L146.53 105.12 L149.54 104.12 L153.23 103.64 L157.63 103.74 L162.71 104.42 L168.40 105.67 L174.56 107.39 L181.02 109.48 L187.60 111.78 L194.08 114.14 L200.29 116.39 L206.06 118.38 L211.27 119.97 L215.85 121.09 L219.77 121.67 L223.07 121.72 L225.84 121.27 L228.17 120.38 L230.21 119.17 L232.12 117.74 L234.03 116.21 L236.06 114.70 L238.32 113.30 L240.86 112.07 L243.73 111.07 L246.92 110.32 L250.39 109.80 L254.11 109.49 L258.00 109.34 L262.01 109.31 L266.07 109.35 L270.12 109.41 L274.14 109.46 L278.09 109.47 L281.96 109.42 L285.76 109.32 L289.50 109.16 L293.19 108.96 L296.85 108.72 L300.49 108.47 L304.13 108.20 L307.77 107.93 L311.41 107.66 L315.05 107.39 L318.70 107.13 L322.35 106.87 L326.00 106.61"/>
+    <path data-release-strand="4" stroke-width="1.5" opacity="1" d="M34.00 115.00 L37.65 115.30 L41.30 115.60 L44.95 115.90 L48.59 116.20 L52.23 116.49 L55.86 116.77 L59.49 117.04 L63.11 117.31 L66.73 117.58 L70.38 117.86 L74.07 118.16 L77.81 118.50 L81.63 118.90 L85.54 119.35 L89.55 119.88 L93.64 120.46 L97.81 121.09 L102.00 121.72 L106.15 122.33 L110.21 122.85 L114.09 123.23 L117.72 123.42 L121.04 123.37 L124.01 123.04 L126.60 122.42 L128.85 121.52 L130.79 120.40 L132.54 119.12 L134.21 117.76 L135.95 116.45 L137.91 115.30 L140.26 114.42 L143.12 113.92 L146.60 113.87 L150.76 114.31 L155.60 115.25 L161.06 116.66 L167.06 118.44 L173.43 120.50 L180.00 122.70 L186.57 124.88 L192.94 126.91 L198.94 128.64 L204.40 129.96 L209.24 130.79 L213.40 131.11 L216.88 130.91 L219.74 130.23 L222.09 129.15 L224.05 127.78 L225.79 126.22 L227.46 124.61 L229.21 123.04 L231.15 121.61 L233.40 120.39 L235.99 119.42 L238.96 118.73 L242.28 118.29 L245.91 118.07 L249.79 118.04 L253.85 118.13 L258.00 118.28 L262.19 118.45 L266.36 118.59 L270.45 118.68 L274.46 118.69 L278.37 118.63 L282.19 118.49 L285.93 118.29 L289.62 118.04 L293.27 117.75 L296.89 117.45 L300.51 117.14 L304.14 116.83 L307.77 116.52 L311.41 116.21 L315.05 115.91 L318.70 115.60 L322.35 115.30 L326.00 115.00"/>
+    <path data-release-strand="5" stroke-width="0.9" opacity="0.62" d="M34.00 120.26 L37.65 120.68 L41.30 121.10 L44.95 121.52 L48.59 121.93 L52.23 122.34 L55.87 122.74 L59.51 123.14 L63.15 123.54 L66.81 123.95 L70.50 124.39 L74.24 124.86 L78.04 125.38 L81.91 125.94 L85.86 126.55 L89.88 127.18 L93.93 127.82 L97.99 128.42 L102.00 128.93 L105.89 129.31 L109.61 129.51 L113.08 129.48 L116.27 129.20 L119.14 128.66 L121.68 127.87 L123.94 126.89 L125.97 125.77 L127.88 124.62 L129.79 123.55 L131.83 122.67 L134.16 122.11 L136.93 121.94 L140.23 122.26 L144.15 123.09 L148.73 124.43 L153.94 126.22 L159.71 128.39 L165.92 130.79 L172.40 133.28 L178.98 135.69 L185.44 137.86 L191.60 139.65 L197.29 140.93 L202.37 141.63 L206.77 141.71 L210.46 141.20 L213.47 140.15 L215.89 138.65 L217.83 136.85 L219.45 134.87 L220.93 132.87 L222.41 130.97 L224.05 129.29 L225.98 127.90 L228.27 126.86 L230.98 126.18 L234.10 125.84 L237.60 125.79 L241.43 125.98 L245.51 126.31 L249.76 126.72 L254.08 127.14 L258.41 127.51 L262.69 127.79 L266.86 127.96 L270.92 128.00 L274.86 127.92 L278.69 127.75 L282.42 127.49 L286.09 127.18 L289.71 126.83 L293.32 126.48 L296.92 126.12 L300.52 125.76 L304.14 125.41 L307.77 125.07 L311.41 124.74 L315.05 124.40 L318.70 124.07 L322.35 123.73 L326.00 123.39"/>
+    <path data-release-strand="6" stroke-width="0.9" opacity="0.74" d="M34.00 125.49 L37.65 126.03 L41.30 126.57 L44.95 127.10 L48.59 127.62 L52.24 128.15 L55.88 128.66 L59.53 129.19 L63.20 129.72 L66.89 130.28 L70.61 130.86 L74.39 131.47 L78.23 132.10 L82.12 132.76 L86.05 133.40 L90.01 134.01 L93.95 134.54 L97.83 134.95 L101.59 135.20 L105.17 135.25 L108.54 135.08 L111.64 134.68 L114.47 134.07 L117.02 133.29 L119.35 132.42 L121.51 131.54 L123.62 130.77 L125.80 130.22 L128.17 130.00 L130.88 130.20 L134.04 130.88 L137.76 132.07 L142.07 133.76 L147.01 135.89 L152.51 138.35 L158.50 141.00 L164.83 143.67 L171.33 146.20 L177.81 148.40 L184.06 150.12 L189.92 151.25 L195.22 151.70 L199.85 151.47 L203.77 150.57 L206.97 149.08 L209.51 147.14 L211.49 144.88 L213.06 142.49 L214.39 140.12 L215.65 137.93 L217.01 136.06 L218.63 134.58 L220.60 133.56 L223.02 132.99 L225.90 132.86 L229.23 133.09 L232.97 133.59 L237.04 134.28 L241.35 135.05 L245.80 135.81 L250.30 136.48 L254.78 137.02 L259.16 137.38 L263.40 137.55 L267.50 137.55 L271.45 137.40 L275.27 137.13 L278.98 136.78 L282.62 136.38 L286.20 135.95 L289.77 135.53 L293.34 135.11 L296.92 134.72 L300.52 134.34 L304.13 133.97 L307.76 133.61 L311.40 133.26 L315.05 132.90 L318.70 132.54 L322.35 132.18 L326.00 131.81"/>
+    <path data-release-strand="7" stroke-width="0.9" opacity="0.62" d="M34.00 130.69 L37.65 131.34 L41.30 131.98 L44.95 132.62 L48.60 133.26 L52.24 133.89 L55.90 134.52 L59.56 135.17 L63.25 135.82 L66.96 136.49 L70.71 137.17 L74.51 137.86 L78.34 138.54 L82.20 139.18 L86.07 139.76 L89.91 140.24 L93.69 140.58 L97.35 140.75 L100.84 140.73 L104.14 140.52 L107.20 140.14 L110.02 139.62 L112.63 139.04 L115.07 138.49 L117.41 138.05 L119.75 137.85 L122.21 137.97 L124.92 138.51 L127.99 139.53 L131.52 141.03 L135.60 143.00 L140.26 145.37 L145.47 148.02 L151.19 150.80 L157.30 153.53 L163.65 156.04 L170.06 158.15 L176.34 159.70 L182.30 160.57 L187.77 160.70 L192.63 160.08 L196.78 158.75 L200.19 156.81 L202.89 154.42 L204.97 151.74 L206.55 148.97 L207.80 146.30 L208.89 143.92 L210.02 141.95 L211.34 140.50 L213.01 139.61 L215.11 139.29 L217.72 139.49 L220.84 140.12 L224.44 141.07 L228.46 142.22 L232.80 143.45 L237.37 144.63 L242.04 145.66 L246.72 146.49 L251.33 147.07 L255.80 147.39 L260.10 147.47 L264.22 147.33 L268.16 147.02 L271.95 146.59 L275.61 146.10 L279.20 145.57 L282.73 145.05 L286.25 144.55 L289.78 144.09 L293.33 143.66 L296.90 143.27 L300.50 142.89 L304.12 142.52 L307.76 142.16 L311.40 141.80 L315.05 141.42 L318.70 141.04 L322.35 140.66 L326.00 140.26"/>
+    <path data-release-strand="8" stroke-width="0.9" opacity="0.74" d="M34.00 135.82 L37.65 136.58 L41.30 137.33 L44.95 138.08 L48.60 138.81 L52.25 139.55 L55.91 140.29 L59.59 141.03 L63.29 141.78 L67.01 142.53 L70.77 143.27 L74.55 143.97 L78.35 144.63 L82.15 145.20 L85.92 145.66 L89.61 145.99 L93.20 146.16 L96.64 146.17 L99.89 146.05 L102.96 145.83 L105.82 145.56 L108.52 145.34 L111.10 145.24 L113.63 145.37 L116.22 145.82 L118.96 146.67 L121.99 147.95 L125.39 149.69 L129.26 151.84 L133.65 154.34 L138.57 157.06 L143.99 159.85 L149.82 162.52 L155.95 164.91 L162.22 166.81 L168.45 168.10 L174.45 168.65 L180.05 168.40 L185.08 167.37 L189.45 165.61 L193.09 163.25 L196.00 160.45 L198.23 157.42 L199.89 154.38 L201.13 151.53 L202.12 149.06 L203.06 147.14 L204.13 145.85 L205.51 145.25 L207.31 145.31 L209.62 145.98 L212.50 147.14 L215.92 148.66 L219.84 150.37 L224.17 152.13 L228.81 153.79 L233.64 155.24 L238.53 156.38 L243.38 157.19 L248.11 157.64 L252.65 157.75 L256.98 157.58 L261.09 157.19 L264.99 156.63 L268.72 155.98 L272.32 155.31 L275.83 154.65 L279.30 154.03 L282.76 153.48 L286.23 152.99 L289.74 152.56 L293.28 152.17 L296.86 151.80 L300.47 151.45 L304.10 151.10 L307.75 150.74 L311.40 150.37 L315.05 149.99 L318.70 149.59 L322.35 149.19 L326.00 148.78"/>
+  </g>
+  <g class="release-tips" fill="#efd4a2"><circle cx="326" cy="72.75" r="1.2" opacity=".72"/><circle cx="326" cy="83.41" r="1.2" opacity=".72"/><circle cx="326" cy="93.99" r="1.2" opacity=".72"/><circle cx="326" cy="104.51" r="1.2" opacity=".72"/><circle cx="326" cy="115.00" r="2" opacity=".72"/><circle cx="326" cy="125.49" r="1.2" opacity=".72"/><circle cx="326" cy="136.01" r="1.2" opacity=".72"/><circle cx="326" cy="146.59" r="1.2" opacity=".72"/><circle cx="326" cy="157.25" r="1.2" opacity=".72"/></g></svg></div>
+        <h3>Освободиться</h3><p>От не ресурсных состояний (тревога, раздражение, апатия, усталость и др.).</p>
+      </article>
+      <article class="flow-stage">
+        <div class="stage-art stage-clarity" aria-hidden="true"><svg class="stage-vector solution-vector" viewBox="0 0 360 230" aria-hidden="true" focusable="false">
+ <defs>
+  <linearGradient id="solution-gradient" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#99e0cd"/><stop offset="1" stop-color="#f8dfa7"/></linearGradient>
+  <radialGradient id="solution-halo"><stop offset="0" stop-color="#83d8c6" stop-opacity=".14"/><stop offset="1" stop-color="#83d8c6" stop-opacity="0"/></radialGradient>
+ </defs>
+ <ellipse cx="183" cy="115" rx="147" ry="98" fill="url(#solution-halo)"/>
+ <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+   <path d="M37 115 H112" stroke="#aad9ca" stroke-width="1.5" opacity=".8"/>
+   <path d="M112 115 H182" stroke="#c6d6c6" stroke-width="1.4" stroke-dasharray="3 7" opacity=".6"/>
+   <path d="M190 92 V138" stroke="#e1c18b" stroke-width="2.1" opacity=".72"/>
+   <path d="M112 115 C147 115 148 45 212 45 S276 45 323 45" stroke="#87c7b5" stroke-width="1.2" opacity=".34"/>
+   <path d="M112 115 C148 115 150 185 212 185 S277 185 323 185" stroke="#87c7b5" stroke-width="1.2" opacity=".34"/>
+   <path d="M37 115 H112" class="solution-entry" pathLength="1" stroke="#f8dfa7" stroke-width="2.1"/>
+   <path d="M112 115 H182" class="solution-blocked" pathLength="1" stroke="#e8cba0" stroke-width="1.8"/>
+   <path d="M112 115 C147 115 148 45 212 45 S276 45 323 45" class="solution-route route-a" pathLength="1" stroke="url(#solution-gradient)" stroke-width="2.2"/>
+   <path d="M112 115 C148 115 150 185 212 185 S277 185 323 185" class="solution-route route-b" pathLength="1" stroke="url(#solution-gradient)" stroke-width="2.2"/>
+ </g>
+ <circle cx="37" cy="115" r="4.3" fill="#afdcc9"/>
+ <circle cx="112" cy="115" r="4.5" fill="#f3d9a8"/>
+ <g class="solution-end end-a"><circle cx="323" cy="45" r="9" stroke="#e7d4a9" stroke-width=".8" fill="none" opacity=".65"/><circle cx="323" cy="45" r="3.7" fill="#f5d9a2"/></g>
+ <g class="solution-end end-b"><circle cx="323" cy="185" r="9" stroke="#e7d4a9" stroke-width=".8" fill="none" opacity=".65"/><circle cx="323" cy="185" r="3.7" fill="#f5d9a2"/></g>
+ <g class="solution-stop" stroke="#e5c397" stroke-width="1.7" stroke-linecap="round"><path d="M181 110 l11 10 M192 110 l-11 10"/></g>
+ </svg></div>
+        <h3>Найти новые решения</h3><p>Там, где раньше был только тупик.</p>
+      </article>
+      <article class="flow-stage">
+        <div class="stage-art stage-energy" aria-hidden="true"><svg class="stage-vector energy-vector" viewBox="0 0 360 230" aria-hidden="true" focusable="false">
+ <defs>
+   <radialGradient id="energy-halo"><stop offset="0" stop-color="#f4d0a0" stop-opacity=".36"/><stop offset=".4" stop-color="#e9c88d" stop-opacity=".12"/><stop offset="1" stop-color="#76d6c4" stop-opacity="0"/></radialGradient>
+   <radialGradient id="energy-core"><stop offset="0" stop-color="#fff5ce"/><stop offset=".38" stop-color="#f6db9d"/><stop offset="1" stop-color="#dea86b" stop-opacity=".15"/></radialGradient>
+   <linearGradient id="energy-rays" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#84d2c1"/><stop offset=".6" stop-color="#ecd09d"/><stop offset="1" stop-color="#fff0bf"/></linearGradient>
+ </defs>
+ <circle cx="180" cy="115" r="105" fill="url(#energy-halo)" class="energy-glow"/>
+ <g fill="none" stroke="#bce3d3" stroke-width=".75">
+  <circle cx="180" cy="115" r="53" class="energy-ring ring-one" opacity=".42"/>
+  <circle cx="180" cy="115" r="73" class="energy-ring ring-two" opacity=".30"/>
+  <circle cx="180" cy="115" r="95" class="energy-ring ring-three" opacity=".17"/>
+ </g>
+ <g class="energy-rays" stroke="url(#energy-rays)" fill="none" stroke-linecap="round">
+<path d="M218.00 115.00 L267.00 115.00" stroke-width="1.5" opacity="0.9"/><path d="M224.35 133.37 L242.82 141.02" stroke-width="0.9" opacity="0.55"/><path d="M206.87 141.87 L241.52 176.52" stroke-width="1.5" opacity="0.9"/><path d="M198.37 159.35 L206.02 177.82" stroke-width="0.9" opacity="0.55"/><path d="M180.00 153.00 L180.00 202.00" stroke-width="1.5" opacity="0.9"/><path d="M161.63 159.35 L153.98 177.82" stroke-width="0.9" opacity="0.55"/><path d="M153.13 141.87 L118.48 176.52" stroke-width="1.5" opacity="0.9"/><path d="M135.65 133.37 L117.18 141.02" stroke-width="0.9" opacity="0.55"/><path d="M142.00 115.00 L93.00 115.00" stroke-width="1.5" opacity="0.9"/><path d="M135.65 96.63 L117.18 88.98" stroke-width="0.9" opacity="0.55"/><path d="M153.13 88.13 L118.48 53.48" stroke-width="1.5" opacity="0.9"/><path d="M161.63 70.65 L153.98 52.18" stroke-width="0.9" opacity="0.55"/><path d="M180.00 77.00 L180.00 28.00" stroke-width="1.5" opacity="0.9"/><path d="M198.37 70.65 L206.02 52.18" stroke-width="0.9" opacity="0.55"/><path d="M206.87 88.13 L241.52 53.48" stroke-width="1.5" opacity="0.9"/><path d="M224.35 96.63 L242.82 88.98" stroke-width="0.9" opacity="0.55"/></g>
+ <g class="energy-center"><circle cx="180" cy="115" r="31" fill="url(#energy-core)" opacity=".72"/><circle cx="180" cy="115" r="17" fill="#f6d9a0" opacity=".17"/><circle cx="180" cy="115" r="7" fill="#fff5d5"/><circle cx="180" cy="115" r="25" stroke="#f8dfa7" stroke-width="1.1" fill="none" opacity=".82"/></g>
+ </svg></div>
+        <h3>Вернуть энергию</h3><p>Интерес и радость.</p>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="trust continuation" id="trust" aria-labelledby="trust-title">
+  <div class="wrap trust-layout">
+    <div class="trust-intro">
+      <h2 id="trust-title">Почему мне<br><em>можно доверять</em></h2>
+      <p>Я сам проходил через все эти этапы — знаю, каково это, когда внутри шторм, а снаружи нужно держать фасад. Мне знакомы усталость, выгорание, потеря интереса и ощущение, что всё идёт по кругу.</p>
+      <div class="experience"><span class="experience-number">16<span> лет</span></span><span class="experience-label">в практике изменений</span></div>
+    </div>
+    <div class="trust-facts">
+      <article><span class="dot" aria-hidden="true"></span><p>Предприниматель, в прошлом топ-менеджер крупной компании.</p></article>
+      <article><span class="dot" aria-hidden="true"></span><p>Коуч, преподаватель осознанности, мастер гвоздестояния, обладатель чёрного пояса по Айкидо.</p></article>
+      <article><span class="dot" aria-hidden="true"></span><p>Обучался в ретритных центрах Индии, России и Таиланда.</p></article>
+      <article><span class="dot" aria-hidden="true"></span><p>Я — человек, который умеет слушать, задавать честные вопросы, поддерживать и быть рядом, когда особенно трудно.</p></article>
+    </div>
+  </div>
+</section>
+<section class="values continuation" id="values" aria-labelledby="values-title">
+  <div class="wrap">
+    <h2 id="values-title">Мои <em>ценности</em></h2>
+    <div class="value-grid">
+      <div class="value"><span class="value-symbol" aria-hidden="true">✧</span><h3>Искренность</h3></div>
+      <div class="value"><span class="value-symbol care-symbol" aria-hidden="true">◌</span><h3>Бережность</h3></div>
+      <div class="value"><span class="value-symbol" aria-hidden="true">◇</span><h3>Честность</h3></div>
+      <div class="value"><span class="value-symbol" aria-hidden="true">◎</span><h3>Конфиденциальность</h3></div>
+    </div>
+    <div class="personal-note">
+      <p>Люблю спорт, путешествия, горы, психологию, саморазвитие и медитации. Вижу силу в простом человеческом общении и поддержке.</p>
+    </div>
+  </div>
+</section>
+<section class="first-session continuation" id="first-session" aria-labelledby="session-title">
+  <div class="wrap session-shell">
+    <div class="session-card">
+      <div class="session-card-copy">
+        <p class="eyebrow"><span class="rule"></span>Первый понятный шаг</p>
+        <h2 id="session-title">Бесплатная<br><em>стратегическая сессия</em></h2>
+        <p class="session-description">Это консультация, где у вас есть возможность взглянуть на свою ситуацию с новой стороны и найти решения, которые уже давно ждут вас.</p>
+        <h3 class="session-outcomes-title">Что вы унесёте с сессии:</h3>
+        <ul class="session-outcomes">
+          <li><span class="dot" aria-hidden="true"></span><span>Понимание того, что мешает вам двигаться вперёд</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span>Ясный взгляд на свою ситуацию с новой стороны</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span>План действий — конкретные шаги к изменениям</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span>Понимание того, как вернуть энергию, ясность и радость в жизнь и бизнес</span></li>
+        </ul>
+        <div class="session-meta">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>1 час сессии</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="m15 10 5-3v10l-5-3"/></svg>Zoom или MAX</span>
+        </div>
+      </div>
+      <aside class="session-booking">
+        <svg class="session-calendar" viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="15" y="19" width="50" height="49" rx="6"/><path d="M15 33h50M28 12v15M52 12v15"/><path d="m30 49 7 7 14-14" stroke-width="2"/>
+        </svg>
+        <h3>Верните себе ясность</h3>
+        <p>Забронируйте удобное время. Встреча бесплатна, конфиденциальна и ни к чему вас не обязывает.</p>
+        <button type="button" class="primary" data-session>Сессия без оплаты</button>
+      </aside>
+    </div>
+  </div>
+</section>
+<section class="exploration" id="exploration" aria-labelledby="exploration-title">
+  <div class="wrap">
+    <div class="exploration-head">
+      <div><p class="eyebrow"><span class="rule"></span>По желанию</p><h2 id="exploration-title">Продолжить <em>исследование</em></h2><p>Заметьте своё состояние, задайте себе вопросы и проследите, как из решения рождается действие.</p></div>
+      <button type="button" class="primary" id="explore-toggle" aria-expanded="false" aria-controls="explore-content">Исследовать своё состояние</button>
+    </div>
+    <div id="explore-content" class="explore-content" hidden>
+      <div class="breathing" id="moment">
+        <div class="breath-copy">
+          <p class="eyebrow"><span class="rule"></span>Практическая пауза</p>
+          <h3>Замедлите шаг на 30 секунд</h3>
+          <p>Прежде чем исследовать разум, настроим тело. Сделайте спокойный выдох, нажмите кнопку и следуйте движениям интерактивного круга, если вам комфортно.</p>
+          <button type="button" class="outline" id="breath-btn">Начать практику дыхания</button>
+        </div>
+        <div class="breath-circle-wrap" aria-live="polite">
+          <div class="breath-glow" id="breath-glow"></div>
+          <svg class="breath-meter" viewBox="0 0 240 240" aria-hidden="true" focusable="false">
+            <circle class="breath-ticks" cx="120" cy="120" r="115" pathLength="60"/>
+            <circle class="breath-track" cx="120" cy="120" r="106"/>
+            <circle class="breath-progress" id="breath-progress" cx="120" cy="120" r="106" pathLength="100" transform="rotate(-90 120 120)"/>
+          </svg>
+          <div class="breath-circle" id="breath-visual"><span id="breath-text">Старт</span><span id="breath-seconds" class="breath-seconds" aria-hidden="true" hidden></span></div>
+        </div>
+      </div>
+      <div class="diagnostics-head">
+        <div><p class="eyebrow"><span class="rule"></span>Ваш текущий контекст</p><h2>Возможно, сейчас<br><em>вы узнаёте себя</em></h2></div>
+        <p>Когда внешне всё выглядит собранно, а внутри растёт усталость, чаще всего страдает не дисциплина, а сама система восстановления. Отметьте маркеры своего состояния:</p>
+      </div>
+      <div class="symptom-grid" id="symptom-grid">
+        <label class="symptom-card"><input type="checkbox" class="symptom-input" value="0"><span class="check-box" aria-hidden="true"></span><span class="symptom-text">Всё чаще чувствуете усталость, даже после полноценного отдыха или выходных</span><span class="select-label" aria-hidden="true">Выбрать</span></label>
+        <label class="symptom-card"><input type="checkbox" class="symptom-input" value="1"><span class="check-box" aria-hidden="true"></span><span class="symptom-text">Потеряли прежний драйв и интерес к делу, которое раньше глубоко вдохновляло</span><span class="select-label" aria-hidden="true">Выбрать</span></label>
+        <label class="symptom-card"><input type="checkbox" class="symptom-input" value="2"><span class="check-box" aria-hidden="true"></span><span class="symptom-text">Постоянно держите колоссальное напряжение внутри, ожидая подвоха</span><span class="select-label" aria-hidden="true">Выбрать</span></label>
+        <label class="symptom-card"><input type="checkbox" class="symptom-input" value="3"><span class="check-box" aria-hidden="true"></span><span class="symptom-text">Бизнес растёт, процессы идут, а искренней радости от этого становится только меньше</span><span class="select-label" aria-hidden="true">Выбрать</span></label>
+        <label class="symptom-card"><input type="checkbox" class="symptom-input" value="4"><span class="check-box" aria-hidden="true"></span><span class="symptom-text">Сложно остановить бесконечный поток мыслей, тревоги и рабочих сценариев по ночам</span><span class="select-label" aria-hidden="true">Выбрать</span></label>
+        <label class="symptom-card"><input type="checkbox" class="symptom-input" value="5"><span class="check-box" aria-hidden="true"></span><span class="symptom-text">Кажется, что живёте «на автомате», отыгрывая роли и социальные сценарии</span><span class="select-label" aria-hidden="true">Выбрать</span></label>
+      </div>
+      <div id="diagnostics-summary" class="diagnostics-summary" hidden aria-live="polite">
+        <p class="eyebrow">Ваши наблюдения</p>
+        <p id="diagnostics-text"></p>
+        <p class="self-note">Это упражнение для саморефлексии, а не медицинская диагностика.</p>
+        <button type="button" class="primary" id="diagnostics-cta">Разобрать показатели на сессии</button>
+      </div>
+      <p class="diagnostics-quote">«Сильные люди тоже устают. И это не слабость».</p>
+      <button type="button" class="collapse-explore outline">Свернуть исследование</button>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-layout">
+    <div class="footer-brand"><a href="#home" class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Михаил Загумённов</span></a><p>Экспоненциальный коуч для предпринимателей<br class="desktop-break"> и ТОП-менеджеров</p></div>
+    <nav class="footer-nav" aria-label="Разделы сайта">
+      <a href="#home">В начало</a><a href="#about">Обо мне</a>
+      <a href="#audience">Кому я могу помочь</a><a href="#philosophy">Моя философия</a>
+      <a href="#approach">Мой подход</a><a href="#values">Ценности</a>
+      <a href="#first-session">Первая сессия</a><a href="#moment" id="moment-link">Момент для себя</a>
+    </nav>
+    <div class="footer-contact">
+      <a class="footer-phone" href="tel:+79152920408">+7 915 292-04-08</a>
+      <div class="messenger-links"><a href="https://wa.me/79152920408" target="_blank" rel="noopener noreferrer">WhatsApp</a><a href="https://t.me/+79152920408" target="_blank" rel="noopener noreferrer">Telegram</a><a href="https://max.ru/" id="max-link" target="_blank" rel="noopener noreferrer" title="Открыть MAX; номер будет скопирован">MAX</a><button type="button" class="text-btn" id="copy-number">скопировать номер</button></div>
+      <button type="button" class="prepare-message text-btn" id="prepare-message">Подготовить сообщение</button>
+      <p id="copy-status" role="status" class="copy-status"></p>
+    </div>
+  </div>
+</footer>
+<dialog id="message-dialog">
+  <div class="dialog-body message-body">
+    <button class="close" type="button" aria-label="Закрыть">×</button>
+    <h2>Подготовить<br><em>сообщение</em></h2>
+    <p>Вы можете дополнить сообщение перед отправкой Михаилу.</p>
+    <label for="message-text">Ваше сообщение</label>
+    <textarea id="message-text" rows="5"></textarea>
+    <a class="primary" id="message-whatsapp" href="https://wa.me/79152920408" target="_blank" rel="noopener noreferrer">Открыть WhatsApp</a>
+    <button type="button" class="text-btn message-copy" id="copy-message">Скопировать сообщение</button>
+    <p id="message-status" role="status"></p>
+  </div>
+</dialog>
+<dialog id="session">
+  <div class="dialog-body">
+    <button class="close" type="button" aria-label="Закрыть">×</button>
+    <p class="eyebrow dark"><span class="rule"></span>Знакомство</p>
+    <h2>Стратегическая<br><em>сессия</em></h2>
+    <p>Приглашаю вас на бесплатную стратегическую сессию.</p>
+    <p>Продолжительность — 1 час. Проходит в видеорежиме в Zoom или мессенджере MAX.</p>
+    <p>Почувствовали отклик? Просто напишите мне.</p>
+    <a class="primary" href="https://wa.me/79152920408" target="_blank" rel="noopener noreferrer">Написать в WhatsApp</a>
+    <a class="phone" href="tel:+79152920408">+7 915 292-04-08</a>
+  </div>
+</dialog>
+</body>
+</html>
